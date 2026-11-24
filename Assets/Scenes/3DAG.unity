@@ -218,6 +218,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: eabcc557862c01b4a96e7beb11adeb0b, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.0510069
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: eabcc557862c01b4a96e7beb11adeb0b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 200.63
       objectReference: {fileID: 0}
@@ -6788,7 +6792,7 @@ Camera:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingPath: -1
-  m_TargetTexture: {fileID: 2106376988}
+  m_TargetTexture: {fileID: 2015823385}
   m_TargetDisplay: 0
   m_TargetEye: 3
   m_HDR: 1
@@ -11809,8 +11813,8 @@ Terrain:
   serializedVersion: 6
   m_TerrainData: {fileID: 15600000, guid: 3994193f9f158744fa0d5964ae9e59b8, type: 2}
   m_TreeDistance: 5000
-  m_TreeBillboardDistance: 505
-  m_TreeCrossFadeLength: 5
+  m_TreeBillboardDistance: 170
+  m_TreeCrossFadeLength: 200
   m_TreeMaximumFullLODCount: 50
   m_DetailObjectDistance: 80
   m_DetailObjectDensity: 1
@@ -18974,6 +18978,10 @@ PrefabInstance:
       value: lockedDoor
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: b5f54453d4dc2b94eb18dec7c29c63b2, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.1582618
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b5f54453d4dc2b94eb18dec7c29c63b2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 222.51
       objectReference: {fileID: 0}
@@ -19024,6 +19032,14 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: b5f54453d4dc2b94eb18dec7c29c63b2, type: 3}
       propertyPath: m_Name
       value: house3 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3451118302482216456, guid: b5f54453d4dc2b94eb18dec7c29c63b2, type: 3}
+      propertyPath: m_Convex
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3451118302482216456, guid: b5f54453d4dc2b94eb18dec7c29c63b2, type: 3}
+      propertyPath: m_ProvidesContacts
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6514373297092841044, guid: b5f54453d4dc2b94eb18dec7c29c63b2, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -24104,6 +24120,43 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2006235076}
   m_Mesh: {fileID: 1489463265542914855, guid: e78338b9bbb22f6408c56b87bdee1b8b, type: 3}
+--- !u!84 &2015823385
+RenderTexture:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: OptiWaterPlanarReflectionRT
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 6
+  m_Width: 1024
+  m_Height: 1024
+  m_AntiAliasing: 1
+  m_MipCount: -1
+  m_DepthStencilFormat: 94
+  m_ColorFormat: 4
+  m_MipMap: 0
+  m_GenerateMips: 1
+  m_SRGB: 1
+  m_UseDynamicScale: 0
+  m_UseDynamicScaleExplicit: 0
+  m_BindMS: 0
+  m_EnableCompatibleFormat: 1
+  m_EnableRandomWrite: 0
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_Dimension: 2
+  m_VolumeDepth: 1
+  m_ShadowSamplingMode: 2
 --- !u!4 &2021833786 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 445968, guid: 6ade0516772c81947a4fa1ffdde5ca81, type: 3}
@@ -24744,43 +24797,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2095190206}
   m_Mesh: {fileID: 1976764500800767369, guid: e78338b9bbb22f6408c56b87bdee1b8b, type: 3}
---- !u!84 &2106376988
-RenderTexture:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: OptiWaterPlanarReflectionRT
-  m_ImageContentsHash:
-    serializedVersion: 2
-    Hash: 00000000000000000000000000000000
-  m_IsAlphaChannelOptional: 0
-  serializedVersion: 6
-  m_Width: 1024
-  m_Height: 1024
-  m_AntiAliasing: 1
-  m_MipCount: -1
-  m_DepthStencilFormat: 94
-  m_ColorFormat: 4
-  m_MipMap: 0
-  m_GenerateMips: 1
-  m_SRGB: 1
-  m_UseDynamicScale: 0
-  m_UseDynamicScaleExplicit: 0
-  m_BindMS: 0
-  m_EnableCompatibleFormat: 1
-  m_EnableRandomWrite: 0
-  m_TextureSettings:
-    serializedVersion: 2
-    m_FilterMode: 1
-    m_Aniso: 1
-    m_MipBias: 0
-    m_WrapU: 1
-    m_WrapV: 1
-    m_WrapW: 1
-  m_Dimension: 2
-  m_VolumeDepth: 1
-  m_ShadowSamplingMode: 2
 --- !u!1 &2108354416
 GameObject:
   m_ObjectHideFlags: 0
