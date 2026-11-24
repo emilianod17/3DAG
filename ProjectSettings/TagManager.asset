@@ -8,6 +8,7 @@ TagManager:
   - houseDoor
   - pickup
   - lockedDoor
+  - starterDoor
   layers:
   - Default
   - TransparentFX

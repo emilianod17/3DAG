@@ -59,8 +59,13 @@ public class PlayerCollisions : MonoBehaviour
     // Collision detection
     private void OnControllerColliderHit(ControllerColliderHit hit)
     {
+        if (hit.gameObject.CompareTag("starterDoor"))
+        {
+            OpenDoor();
+        }
+
         // Check if the player hits an object with the houseDoor tag
-        if(hit.gameObject.CompareTag("houseDoor") && PickupCollect.pickupAmount >= 4)
+        if (hit.gameObject.CompareTag("houseDoor") && PickupCollect.pickupAmount >= 4)
         {
             //print("hit the door");
             OpenDoor();
