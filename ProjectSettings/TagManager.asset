@@ -9,6 +9,8 @@ TagManager:
   - pickup
   - lockedDoor
   - starterDoor
+  - Fire
+  - startHint
   layers:
   - Default
   - TransparentFX

@@ -81,17 +81,35 @@ public class PlayerCollisions : MonoBehaviour
             TextHints.textOn = true;
         }
 
-        if(hit.gameObject.CompareTag("lockedDoor")) //&& !isRespawning)
+        if(hit.gameObject.CompareTag("lockedDoor1")) //&& !isRespawning)
         {
             // isRespawning = true;
 
-            TextHints.message = "Can't go there";
+            TextHints.message = "It's late, I shouldn't bother the neighbors.";
 
             TextHints.textOn = true;
 
             // StartCorouting(Respawn(2.0f));
 
             // Time.timeScale = 0;
+        }
+
+        if (hit.gameObject.CompareTag("lockedDoor2"))
+        {
+
+            TextHints.message = "I can't go in there, I should get going.";
+
+            TextHints.textOn = true;
+
+        }
+
+        if (hit.gameObject.CompareTag("lockedDoor3"))
+        {
+
+            TextHints.message = "I should head to the cemetary.";
+
+            TextHints.textOn = true;
+
         }
     }
 
@@ -132,6 +150,16 @@ public class PlayerCollisions : MonoBehaviour
             PickupCollect.pickupAmount++;
 
             audio.PlayOneShot(pickupCollectSound);
+
+            Destroy(coll.gameObject);
+        }
+
+        //Starter Hint
+        if (coll.gameObject.CompareTag("startHint"))
+        {
+            TextHints.message = "I should head to the cemetary for clues about the book of the dead.";
+
+            TextHints.textOn = true;
 
             Destroy(coll.gameObject);
         }
