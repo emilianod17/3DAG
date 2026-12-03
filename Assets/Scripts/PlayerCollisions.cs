@@ -81,7 +81,7 @@ public class PlayerCollisions : MonoBehaviour
             TextHints.textOn = true;
         }
 
-        if(hit.gameObject.CompareTag("lockedDoor1")) //&& !isRespawning)
+        if(hit.gameObject.CompareTag("lockedDoor")) //&& !isRespawning)
         {
             // isRespawning = true;
 

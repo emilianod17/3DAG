@@ -11,6 +11,8 @@ TagManager:
   - starterDoor
   - Fire
   - startHint
+  - lockedDoor2
+  - lockedDoor3
   layers:
   - Default
   - TransparentFX
