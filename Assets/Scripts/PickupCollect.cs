@@ -1,3 +1,4 @@
+using UnityEngine.SceneManagement;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -50,6 +51,10 @@ public class PickupCollect : MonoBehaviour
         else if(pickupAmount == 4)
         {
             hud.texture = pickup4Tex;
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+
+            SceneManager.LoadScene(2);
         }
         else
         {
