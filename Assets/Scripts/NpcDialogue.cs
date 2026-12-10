@@ -1,34 +1,19 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class NpcDialogue : MonoBehaviour
 {
-    bool player_detection = false;
+    public string npcName;
 
-    // Update is called once per frame
-    void Update()
+    [TextArea(2, 5)]
+    public string[] dialogueLines;
+
+    public Animator animator;
+
+    public void SetTalking(bool talking)
     {
-
-        if (player_detection && Input.GetKeyDown(KeyCode.E))
+        if (animator != null)
         {
-            print("PLEASE WORK!");
-        }
-
-    }
-
-    private void OnTriggerEnter(Collider other)
-    {
-        if (other.name == "Player")
-        {
-            player_detection = true;
+            animator.SetBool("IsTalking", talking);
         }
     }
-
-
-    private void OnTriggerExit(Collider other)
-    {
-        player_detection = false;
-    }
-
 }
